@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-01-12T09:12:10",
+    "source": "DC",
+    "event_type": "login_failed",
+    "user": "administrator",
+    "ip": "10.0.0.15"
+  },
+  {
+    "timestamp": "2026-01-12T09:12:25",
+    "source": "DC",
+    "event_type": "login_failed",
+    "user": "administrator",
+    "ip": "10.0.0.15"
+  },
+  {
+    "timestamp": "2026-01-12T09:12:40",
+    "source": "DC",
+    "event_type": "login_success",
+    "user": "administrator",
+    "ip": "10.0.0.15"
+  },
+  {
+    "timestamp": "2026-01-12T09:15:00",
+    "source": "AV",
+    "event_type": "malware_detected",
+    "host": "WS-01",
+    "severity": "high"
+  }
+]
